@@ -1,0 +1,24 @@
+table{
+    width: 75%;
+    text-align: center;
+    margin: 100px auto;
+    border-collapse: collapse;
+    padding: 10px;
+    overflow-x: auto;
+
+}
+table,th,td{
+    border: 1px solid grey;
+}
+tr:nth:child(even){
+    background-color: cyan;
+    color: red;
+
+}
+tr:nth:child(odd){
+    background-color: lightsalmon;
+    color:blue;
+}
+tr:hover{
+    background-color: brown;
+}

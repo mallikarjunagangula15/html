@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Pseudo Elements</title>
+    <style>
+        p::before {
+            content: "🤟"
+        }
+
+        p::after {
+            content: "🤙"
+        }
+
+        span::selection {
+            background-color: #ffa500;
+
+        }
+        div::first-letter{
+            font-size: 30px;
+            color: blue;
+        }
+        div::first-line{
+            color: orange;
+        }
+        input::placeholder{
+            color: orange;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Animi placeat iusto dolorum voluptatem maxime,
+        deserunt quod autem voluptas alias commodi.
+    </div>
+   <input type="text" name="unsername" placeholder="enter yoour name">
+    <p>HTML</p>
+    <P>CSS</P>
+    <P>JAVASCRIPT</P>
+    <P>NODEJS</P>
+    <span>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur, itaque!
+    </span>
+
+</body>
+
+</html>

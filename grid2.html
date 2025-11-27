@@ -1,0 +1,305 @@
+<!--<!DOCTYPE html>
+<html>
+    <head>
+        <title>Grid Examplees</title>
+        <style>
+            .parent{
+                height: 100vh;
+                display:grid;
+                place-content: center;
+            }
+        </style>
+    </head>
+    <body>
+        <section class="parent">
+            <img src="myntra.jpg" alt="myntra.jpg">
+        </section>
+    </body>
+</html>---->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vaaradhi Farms | Natural Products Store</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+header img {
+    width: 160px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    font-size: 15px;
+}
+
+nav p, nav select, nav i {
+    cursor: pointer;
+}
+
+nav p:hover, nav i:hover {
+    color: orange;
+}
+
+hr {
+    border: 1px solid #ccc;
+}
+
+/* BANNER */
+.banner {
+    width: 100%;
+    height: 320px;
+    background-image: url('https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    margin: 20px auto;
+}
+
+/* MAIN SECTION */
+.container {
+    display: grid;
+    grid-template-columns: 20% 80%;
+    padding: 20px 40px;
+    gap: 20px;
+}
+
+/* LEFT FILTER SECTION */
+.filters {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.filters h3 {
+    margin-bottom: 10px;
+}
+
+.filters p {
+    margin: 5px 0;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.filters p:hover {
+    color: orange;
+}
+
+/* PRODUCTS GRID */
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 6px;
+    background: #fff;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    box-shadow: 0px 0px 10px #aaa;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card h4 {
+    margin: 10px 0;
+}
+
+.product-card button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.product-card button:hover {
+    background: orange;
+}
+
+/* FOOTER */
+.footer {
+    background: #111;
+    color: white;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.footer h3 {
+    margin-bottom: 10px;
+}
+
+.footer p {
+    margin: 6px 0;
+    cursor: pointer;
+}
+
+.footer p:hover {
+    color: orange;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    background: #000;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <img src="https://vaaradhifarms.com/cdn/shop/files/VF_logo_final-02.png?v=1737443815" alt="Vaaradhi Farms Logo">
+
+    <nav>
+        <p>Home</p>
+
+        <select>
+            <option>View Collections</option>
+            <option>Honey</option>
+            <option>Ghee</option>
+            <option>Pickles</option>
+            <option>Snacks</option>
+        </select>
+
+        <p>Shop All</p>
+        <p>FAQ</p>
+        <p>Track Order</p>
+        <p>Contact Us</p>
+        <p>Work With Us</p>
+
+        <i class="fa fa-search"></i>
+        <i class="fa fa-user"></i>
+        <i class="fa fa-shopping-cart"></i>
+    </nav>
+</header>
+
+<hr>
+
+<!-- BANNER -->
+<div class="banner"></div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <!-- FILTERS -->
+    <div class="filters">
+        <h3>Filters</h3>
+        <p>Availability</p>
+        <p>Price</p>
+        <p>Category</p>
+        <p>Quantity</p>
+    </div>
+
+    <!-- PRODUCT GRID -->
+    <div class="products">
+
+        <!-- Sample Product -->
+        <div class="product-card">
+            <img src="https://images.pexels.com/photos/4110250/pexels-photo-4110250.jpeg">
+            <h4>Natural Honey</h4>
+            <p>₹320.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.pexels.com/photos/892552/pexels-photo-892552.jpeg">
+            <h4>Pure Ghee</h4>
+            <p>₹549.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.pexels.com/photos/4198022/pexels-photo-4198022.jpeg">
+            <h4>Pickles</h4>
+            <p>₹199.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.pexels.com/photos/6195002/pexels-photo-6195002.jpeg">
+            <h4>Healthy Seeds</h4>
+            <p>₹129.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+
+    <div>
+        <h3>Quick Links</h3>
+        <p>Home</p>
+        <p>Shop All</p>
+        <p>Collections</p>
+        <p>FAQ</p>
+    </div>
+
+    <div>
+        <h3>Customer Care</h3>
+        <p>Shipping Policy</p>
+        <p>Refund Policy</p>
+        <p>Privacy Policy</p>
+        <p>Terms of Service</p>
+    </div>
+
+    <div>
+        <h3>Certificates</h3>
+        <p>Honey Certificate</p>
+        <p>Ghee Certificate</p>
+    </div>
+
+    <div>
+        <h3>Contact Info</h3>
+        <p>Email: info@vaaradhi.com</p>
+        <p>Phone: +91 98765 43210</p>
+    </div>
+
+</div>
+
+<div class="footer-bottom">
+    © 2025 Vaaradhi Farms – Demo Website | Built For Learning
+</div>
+
+</body>
+</html>
+
