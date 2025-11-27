@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>responsive grid-example</title>
+        <style>
+            .common{
+                background-color: lightblue;
+                padding:20px;
+                text-align: center;
+                font-size: 30px;
+            }
+            .parent{
+                display: grid;
+                gap:20px;
+                grid-template-columns: repeat(3,1fr);
+            }
+            @media (max-width:768px){
+                .parent{
+                    display: grid;
+                    gap: 30px;
+                    grid-template-columns: repeat(2,1fr);
+                }
+
+            }
+            @media(max-width:576px){
+                .parent{
+                    display: grid;
+                    gap: 40px;
+                    grid-template-columns: repeat(1,1fr);
+                }
+
+            }
+        </style>
+    </head>
+    <body>
+        <section class="parent">
+            <section class="common">1</section>
+            <section class="common">2</section>
+            <section class="common">3</section>
+            <section class="common">4</section>
+            <section class="common">5</section>
+            <section class="common">6</section>
+        </section>
+    </body>
+</html>
